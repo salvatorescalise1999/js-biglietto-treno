@@ -15,31 +15,36 @@
 // 100km, 10 anni => prezzo corretto:  €16.80
 // 100km, 70 anni => prezzo corretto: €12.60
 
-let chilometri = prompt("Quanti chilometri vuoi percorrere?");
+const chilometri = prompt("Quanti chilometri vuoi percorrere?");
 let risposta = parseInt(chilometri);
 
 console.log(risposta);
 console.log(typeof (risposta));
 
 
-let anni = prompt("Quanti anni hai?");
+const anni = prompt("Quanti anni hai?");
 
 console.log("calcolo il prezzo per gli utenti con età di", anni, "anni");
+
+const sconto40 = 0.6;
+const sconto20 = 0.8;
 
 
 if (anni >= 18 && anni <= 64) {
     console.log("Non aderisci a nessuno sconto");
     const prezzo = 0.21 * chilometri;
-    console.log("il prezzo del biglietto è di", prezzo, "€");
+    console.log("il prezzo del biglietto è di", prezzo.toFixed(2), "€");
 
 
 } else if (anni < 18) {
     console.log("Applicheremo uno sconto del 20% riguardanti i minorenni");
-    const prezzo = 0.21 * chilometri;
-    console.log("il prezzo del biglietto è di", prezzo, "€");
+    const prezzo = (0.21 * chilometri) * sconto20;
+    console.log("il prezzo del biglietto è di", prezzo.toFixed(2), "€");
 
-} else (anni >= 65){
+} else (anni >= 65); {
     console.log("Applicheremo uno sconto del 40% riguardanti gli over 65");
+    const prezzo = (0.21 * chilometri) * sconto40;
+    console.log("il prezzo del biglietto è di", prezzo.toFixed(2), "€");
 }
 
 
