@@ -29,15 +29,15 @@ const prezzoAlKm = 0.21;
 
 if (anni < 18) {
     console.log("Applicheremo uno sconto del 20% riguardanti i minorenni");
-    const prezzo = (0.21 * chilometri) * sconto20;
+    const prezzo = (prezzoAlKm* chilometri) * sconto20;
     console.log("il prezzo del biglietto è di", prezzo.toFixed(2), "€");
 } else if (anni >= 65) {
     console.log("Applicheremo uno sconto del 40% riguardanti gli over 65");
-    const prezzo = (0.21 * chilometri) * sconto40;
+    const prezzo = (prezzoAlKm * chilometri) * sconto40;
     console.log("il prezzo del biglietto è di", prezzo.toFixed(2), "€");
 } else {
     console.log("Non aderisci a nessuno sconto");
-    const prezzo = 0.21 * chilometri;
+    const prezzo = prezzoAlKm * chilometri;
     console.log("il prezzo del biglietto è di", prezzo.toFixed(2), "€");
 }
 
